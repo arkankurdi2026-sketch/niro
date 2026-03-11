@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Nirochat",
+  "description": "A sleek, high-performance AI chat interface powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
